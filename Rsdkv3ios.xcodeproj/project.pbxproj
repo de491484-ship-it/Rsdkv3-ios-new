@@ -1,0 +1,937 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		R3B000000000000000000001 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000001 /* main.cpp */; };
+		R3B000000000000000000002 /* RetroEngine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000002 /* RetroEngine.cpp */; };
+		R3B000000000000000000003 /* Animation.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000003 /* Animation.cpp */; };
+		R3B000000000000000000004 /* Audio.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000004 /* Audio.cpp */; };
+		R3B000000000000000000005 /* Collision.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000005 /* Collision.cpp */; };
+		R3B000000000000000000006 /* Debug.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000006 /* Debug.cpp */; };
+		R3B000000000000000000007 /* Drawing.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000007 /* Drawing.cpp */; };
+		R3B000000000000000000008 /* Ini.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000008 /* Ini.cpp */; };
+		R3B000000000000000000009 /* Input.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000009 /* Input.cpp */; };
+		R3B00000000000000000000A /* Math.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000A /* Math.cpp */; };
+		R3B00000000000000000000B /* ModAPI.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000B /* ModAPI.cpp */; };
+		R3B00000000000000000000C /* Object.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000C /* Object.cpp */; };
+		R3B00000000000000000000D /* Palette.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000D /* Palette.cpp */; };
+		R3B00000000000000000000E /* Player.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000E /* Player.cpp */; };
+		R3B00000000000000000000F /* Reader.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000F /* Reader.cpp */; };
+		R3B000000000000000000010 /* Scene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000010 /* Scene.cpp */; };
+		R3B000000000000000000011 /* Scene3D.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000011 /* Scene3D.cpp */; };
+		R3B000000000000000000012 /* Script.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000012 /* Script.cpp */; };
+		R3B000000000000000000013 /* Sprite.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000013 /* Sprite.cpp */; };
+		R3B000000000000000000014 /* String.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000014 /* String.cpp */; };
+		R3B000000000000000000015 /* Text.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000015 /* Text.cpp */; };
+		R3B000000000000000000016 /* Userdata.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000016 /* Userdata.cpp */; };
+		R3B000000000000000000017 /* Video.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000017 /* Video.cpp */; };
+		R3B000000000000000000018 /* fcaseopen.c in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000018 /* fcaseopen.c */; };
+		R3D000000000000000000001 /* SDL2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000001 /* SDL2.framework */; };
+		R3D000000000000000000002 /* Ogg.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000002 /* Ogg.framework */; };
+		R3D000000000000000000003 /* vorbis.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000003 /* vorbis.framework */; };
+		R3D000000000000000000004 /* theora.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000004 /* theora.framework */; };
+		R3E000000000000000000001 /* SDL2.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000001 /* SDL2.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		R3G000000000000000000001 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000001 /* UIKit.framework */; };
+		R3G000000000000000000002 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000002 /* Foundation.framework */; };
+		R3G000000000000000000003 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000003 /* AVFoundation.framework */; };
+		R3G000000000000000000004 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000004 /* AudioToolbox.framework */; };
+		R3G000000000000000000005 /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000005 /* CoreAudio.framework */; };
+		R3G000000000000000000006 /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000006 /* CoreBluetooth.framework */; };
+		R3G000000000000000000007 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000007 /* CoreGraphics.framework */; };
+		R3G000000000000000000008 /* CoreHaptics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000008 /* CoreHaptics.framework */; };
+		R3G000000000000000000009 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000009 /* CoreMotion.framework */; };
+		R3G00000000000000000000A /* GameController.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F00000000000000000000A /* GameController.framework */; };
+		R3G00000000000000000000B /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F00000000000000000000B /* Metal.framework */; };
+		R3G00000000000000000000C /* OpenGLES.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F00000000000000000000C /* OpenGLES.framework */; };
+		R3G00000000000000000000D /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F00000000000000000000D /* QuartzCore.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		R30000470000000000000047 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				R3E000000000000000000001 /* SDL2.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		R30000200000000000000020 /* Rsdkv3ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rsdkv3ios.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		R30000210000000000000021 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		R3A000000000000000000001 /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000002 /* RetroEngine.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = RetroEngine.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000003 /* Animation.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Animation.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000004 /* Audio.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Audio.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000005 /* Collision.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Collision.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000006 /* Debug.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Debug.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000007 /* Drawing.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Drawing.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000008 /* Ini.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Ini.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000009 /* Input.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Input.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000A /* Math.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Math.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000B /* ModAPI.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ModAPI.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000C /* Object.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Object.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000D /* Palette.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Palette.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000E /* Player.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Player.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000F /* Reader.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Reader.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000010 /* Scene.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Scene.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000011 /* Scene3D.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Scene3D.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000012 /* Script.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Script.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000013 /* Sprite.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Sprite.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000014 /* String.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = String.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000015 /* Text.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Text.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000016 /* Userdata.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Userdata.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000017 /* Video.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Video.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000018 /* fcaseopen.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = fcaseopen.c; sourceTree = "<group>"; };
+		R3C000000000000000000001 /* SDL2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SDL2.framework; path = dependencies/iOS/SDL2.framework; sourceTree = "<group>"; };
+		R3C000000000000000000002 /* Ogg.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Ogg.framework; path = dependencies/iOS/Ogg.framework; sourceTree = "<group>"; };
+		R3C000000000000000000003 /* vorbis.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = vorbis.framework; path = dependencies/iOS/vorbis.framework; sourceTree = "<group>"; };
+		R3C000000000000000000004 /* theora.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = theora.framework; path = dependencies/iOS/theora.framework; sourceTree = "<group>"; };
+		R3F000000000000000000001 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000002 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000003 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000004 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000005 /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000006 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000007 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000008 /* CoreHaptics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreHaptics.framework; path = System/Library/Frameworks/CoreHaptics.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000009 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		R3F00000000000000000000A /* GameController.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameController.framework; path = System/Library/Frameworks/GameController.framework; sourceTree = SDKROOT; };
+		R3F00000000000000000000B /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		R3F00000000000000000000C /* OpenGLES.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGLES.framework; path = System/Library/Frameworks/OpenGLES.framework; sourceTree = SDKROOT; };
+		R3F00000000000000000000D /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		R30000450000000000000045 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				R3D000000000000000000001 /* SDL2.framework in Frameworks */,
+				R3D000000000000000000002 /* Ogg.framework in Frameworks */,
+				R3D000000000000000000003 /* vorbis.framework in Frameworks */,
+				R3D000000000000000000004 /* theora.framework in Frameworks */,
+				R3G000000000000000000001 /* UIKit.framework in Frameworks */,
+				R3G000000000000000000002 /* Foundation.framework in Frameworks */,
+				R3G000000000000000000003 /* AVFoundation.framework in Frameworks */,
+				R3G000000000000000000004 /* AudioToolbox.framework in Frameworks */,
+				R3G000000000000000000005 /* CoreAudio.framework in Frameworks */,
+				R3G000000000000000000006 /* CoreBluetooth.framework in Frameworks */,
+				R3G000000000000000000007 /* CoreGraphics.framework in Frameworks */,
+				R3G000000000000000000008 /* CoreHaptics.framework in Frameworks */,
+				R3G000000000000000000009 /* CoreMotion.framework in Frameworks */,
+				R3G00000000000000000000A /* GameController.framework in Frameworks */,
+				R3G00000000000000000000B /* Metal.framework in Frameworks */,
+				R3G00000000000000000000C /* OpenGLES.framework in Frameworks */,
+				R3G00000000000000000000D /* QuartzCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		R30000100000000000000010 = {
+			isa = PBXGroup;
+			children = (
+				R30000110000000000000011 /* RSDKv3 */,
+				R30000120000000000000012 /* Frameworks */,
+				R30000130000000000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		R30000110000000000000011 /* RSDKv3 */ = {
+			isa = PBXGroup;
+			children = (
+				R30000210000000000000021 /* Info.plist */,
+				R3A000000000000000000001 /* main.cpp */,
+				R3A000000000000000000002 /* RetroEngine.cpp */,
+				R3A000000000000000000003 /* Animation.cpp */,
+				R3A000000000000000000004 /* Audio.cpp */,
+				R3A000000000000000000005 /* Collision.cpp */,
+				R3A000000000000000000006 /* Debug.cpp */,
+				R3A000000000000000000007 /* Drawing.cpp */,
+				R3A000000000000000000008 /* Ini.cpp */,
+				R3A000000000000000000009 /* Input.cpp */,
+				R3A00000000000000000000A /* Math.cpp */,
+				R3A00000000000000000000B /* ModAPI.cpp */,
+				R3A00000000000000000000C /* Object.cpp */,
+				R3A00000000000000000000D /* Palette.cpp */,
+				R3A00000000000000000000E /* Player.cpp */,
+				R3A00000000000000000000F /* Reader.cpp */,
+				R3A000000000000000000010 /* Scene.cpp */,
+				R3A000000000000000000011 /* Scene3D.cpp */,
+				R3A000000000000000000012 /* Script.cpp */,
+				R3A000000000000000000013 /* Sprite.cpp */,
+				R3A000000000000000000014 /* String.cpp */,
+				R3A000000000000000000015 /* Text.cpp */,
+				R3A000000000000000000016 /* Userdata.cpp */,
+				R3A000000000000000000017 /* Video.cpp */,
+				R3A000000000000000000018 /* fcaseopen.c */,
+			);
+			path = RSDKv3;
+			sourceTree = "<group>";
+		};
+		R30000120000000000000012 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				R3C000000000000000000001 /* SDL2.framework */,
+				R3C000000000000000000002 /* Ogg.framework */,
+				R3C000000000000000000003 /* vorbis.framework */,
+				R3C000000000000000000004 /* theora.framework */,
+				R3F000000000000000000001 /* UIKit.framework */,
+				R3F000000000000000000002 /* Foundation.framework */,
+				R3F000000000000000000003 /* AVFoundation.framework */,
+				R3F000000000000000000004 /* AudioToolbox.framework */,
+				R3F000000000000000000005 /* CoreAudio.framework */,
+				R3F000000000000000000006 /* CoreBluetooth.framework */,
+				R3F000000000000000000007 /* CoreGraphics.framework */,
+				R3F000000000000000000008 /* CoreHaptics.framework */,
+				R3F000000000000000000009 /* CoreMotion.framework */,
+				R3F00000000000000000000A /* GameController.framework */,
+				R3F00000000000000000000B /* Metal.framework */,
+				R3F00000000000000000000C /* OpenGLES.framework */,
+				R3F00000000000000000000D /* QuartzCore.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		R30000130000000000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				R30000200000000000000020 /* Rsdkv3ios.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		R30000400000000000000040 /* Rsdkv3ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = R30000410000000000000041 /* Build configuration list for PBXNativeTarget "Rsdkv3ios" */;
+			buildPhases = (
+				R30000440000000000000044 /* Sources */,
+				R30000450000000000000045 /* Frameworks */,
+				R30000460000000000000046 /* Resources */,
+				R30000470000000000000047 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Rsdkv3ios;
+			productName = Rsdkv3ios;
+			productReference = R30000200000000000000020 /* Rsdkv3ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		R30000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					R30000400000000000000040 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = R30000020000000000000002 /* Build configuration list for PBXProject "Rsdkv3ios" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = R30000100000000000000010;
+			productRefGroup = R30000130000000000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				R30000400000000000000040 /* Rsdkv3ios */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R30000460000000000000046 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		R30000440000000000000044 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				R3B000000000000000000001 /* main.cpp in Sources */,
+				R3B000000000000000000002 /* RetroEngine.cpp in Sources */,
+				R3B000000000000000000003 /* Animation.cpp in Sources */,
+				R3B000000000000000000004 /* Audio.cpp in Sources */,
+				R3B000000000000000000005 /* Collision.cpp in Sources */,
+				R3B000000000000000000006 /* Debug.cpp in Sources */,
+				R3B000000000000000000007 /* Drawing.cpp in Sources */,
+				R3B000000000000000000008 /* Ini.cpp in Sources */,
+				R3B000000000000000000009 /* Input.cpp in Sources */,
+				R3B00000000000000000000A /* Math.cpp in Sources */,
+				R3B00000000000000000000B /* ModAPI.cpp in Sources */,
+				R3B00000000000000000000C /* Object.cpp in Sources */,
+				R3B00000000000000000000D /* Palette.cpp in Sources */,
+				R3B00000000000000000000E /* Player.cpp in Sources */,
+				R3B00000000000000000000F /* Reader.cpp in Sources */,
+				R3B000000000000000000010 /* Scene.cpp in Sources */,
+				R3B000000000000000000011 /* Scene3D.cpp in Sources */,
+				R3B000000000000000000012 /* Script.cpp in Sources */,
+				R3B000000000000000000013 /* Sprite.cpp in Sources */,
+				R3B000000000000000000014 /* String.cpp in Sources */,
+				R3B000000000000000000015 /* Text.cpp in Sources */,
+				R3B000000000000000000016 /* Userdata.cpp in Sources */,
+				R3B000000000000000000017 /* Video.cpp in Sources */,
+				R3B000000000000000000018 /* fcaseopen.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		R30000030000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"RETRO_USING_SDL2=1",
+					"RETRO_MOD_LOADER=1",
+					"RETRO_USE_HW_RENDER=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		R30000040000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"NDEBUG=1",
+					"RETRO_USING_SDL2=1",
+					"RETRO_MOD_LOADER=1",
+					"RETRO_USE_HW_RENDER=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		R30000420000000000000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/dependencies/iOS",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/RSDKv3",
+					"$(PROJECT_DIR)/dependencies/iOS/SDL2.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/Ogg.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/vorbis.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/theora.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/**",
+				);
+				INFOPLIST_FILE = RSDKv3/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rsdkmodding.rsdkv3ios;
+				PRODUCT_NAME = "Rsdkv3ios";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		R30000430000000000000043 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/dependencies/iOS",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/RSDKv3",
+					"$(PROJECT_DIR)/dependencies/iOS/SDL2.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/Ogg.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/vorbis.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/theora.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/**",
+				);
+				INFOPLIST_FILE = RSDKv3/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rsdkmodding.rsdkv3ios;
+				PRODUCT_NAME = "Rsdkv3ios";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		R30000020000000000000002 /* Build configuration list for PBXProject "Rsdkv3ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				R30000030000000000000003 /* Debug */,
+				R30000040000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		R30000410000000000000041 /* Build configuration list for PBXNativeTarget "Rsdkv3ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				R30000420000000000000042 /* Debug */,
+				R30000430000000000000043 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = R30000010000000000000001 /* Project object */;
+}// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		R3B000000000000000000001 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000001 /* main.cpp */; };
+		R3B000000000000000000002 /* RetroEngine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000002 /* RetroEngine.cpp */; };
+		R3B000000000000000000003 /* Animation.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000003 /* Animation.cpp */; };
+		R3B000000000000000000004 /* Audio.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000004 /* Audio.cpp */; };
+		R3B000000000000000000005 /* Collision.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000005 /* Collision.cpp */; };
+		R3B000000000000000000006 /* Debug.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000006 /* Debug.cpp */; };
+		R3B000000000000000000007 /* Drawing.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000007 /* Drawing.cpp */; };
+		R3B000000000000000000008 /* Ini.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000008 /* Ini.cpp */; };
+		R3B000000000000000000009 /* Input.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000009 /* Input.cpp */; };
+		R3B00000000000000000000A /* Math.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000A /* Math.cpp */; };
+		R3B00000000000000000000B /* ModAPI.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000B /* ModAPI.cpp */; };
+		R3B00000000000000000000C /* Object.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000C /* Object.cpp */; };
+		R3B00000000000000000000D /* Palette.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000D /* Palette.cpp */; };
+		R3B00000000000000000000E /* Player.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000E /* Player.cpp */; };
+		R3B00000000000000000000F /* Reader.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A00000000000000000000F /* Reader.cpp */; };
+		R3B000000000000000000010 /* Scene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000010 /* Scene.cpp */; };
+		R3B000000000000000000011 /* Scene3D.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000011 /* Scene3D.cpp */; };
+		R3B000000000000000000012 /* Script.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000012 /* Script.cpp */; };
+		R3B000000000000000000013 /* Sprite.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000013 /* Sprite.cpp */; };
+		R3B000000000000000000014 /* String.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000014 /* String.cpp */; };
+		R3B000000000000000000015 /* Text.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000015 /* Text.cpp */; };
+		R3B000000000000000000016 /* Userdata.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000016 /* Userdata.cpp */; };
+		R3B000000000000000000017 /* Video.cpp in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000017 /* Video.cpp */; };
+		R3B000000000000000000018 /* fcaseopen.c in Sources */ = {isa = PBXBuildFile; fileRef = R3A000000000000000000018 /* fcaseopen.c */; };
+		R3D000000000000000000001 /* SDL2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000001 /* SDL2.framework */; };
+		R3D000000000000000000002 /* Ogg.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000002 /* Ogg.framework */; };
+		R3D000000000000000000003 /* vorbis.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000003 /* vorbis.framework */; };
+		R3D000000000000000000004 /* theora.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000004 /* theora.framework */; };
+		R3E000000000000000000001 /* SDL2.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = R3C000000000000000000001 /* SDL2.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		R3G000000000000000000001 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000001 /* UIKit.framework */; };
+		R3G000000000000000000002 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000002 /* Foundation.framework */; };
+		R3G000000000000000000003 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000003 /* AVFoundation.framework */; };
+		R3G000000000000000000004 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000004 /* AudioToolbox.framework */; };
+		R3G000000000000000000005 /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000005 /* CoreAudio.framework */; };
+		R3G000000000000000000006 /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000006 /* CoreBluetooth.framework */; };
+		R3G000000000000000000007 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000007 /* CoreGraphics.framework */; };
+		R3G000000000000000000008 /* CoreHaptics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000008 /* CoreHaptics.framework */; };
+		R3G000000000000000000009 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F000000000000000000009 /* CoreMotion.framework */; };
+		R3G00000000000000000000A /* GameController.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F00000000000000000000A /* GameController.framework */; };
+		R3G00000000000000000000B /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F00000000000000000000B /* Metal.framework */; };
+		R3G00000000000000000000C /* OpenGLES.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F00000000000000000000C /* OpenGLES.framework */; };
+		R3G00000000000000000000D /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = R3F00000000000000000000D /* QuartzCore.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		R30000470000000000000047 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				R3E000000000000000000001 /* SDL2.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		R30000200000000000000020 /* Rsdkv3ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rsdkv3ios.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		R30000210000000000000021 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		R3A000000000000000000001 /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000002 /* RetroEngine.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = RetroEngine.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000003 /* Animation.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Animation.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000004 /* Audio.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Audio.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000005 /* Collision.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Collision.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000006 /* Debug.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Debug.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000007 /* Drawing.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Drawing.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000008 /* Ini.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Ini.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000009 /* Input.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Input.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000A /* Math.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Math.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000B /* ModAPI.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ModAPI.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000C /* Object.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Object.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000D /* Palette.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Palette.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000E /* Player.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Player.cpp; sourceTree = "<group>"; };
+		R3A00000000000000000000F /* Reader.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Reader.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000010 /* Scene.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Scene.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000011 /* Scene3D.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Scene3D.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000012 /* Script.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Script.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000013 /* Sprite.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Sprite.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000014 /* String.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = String.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000015 /* Text.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Text.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000016 /* Userdata.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Userdata.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000017 /* Video.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Video.cpp; sourceTree = "<group>"; };
+		R3A000000000000000000018 /* fcaseopen.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = fcaseopen.c; sourceTree = "<group>"; };
+		R3C000000000000000000001 /* SDL2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SDL2.framework; path = dependencies/iOS/SDL2.framework; sourceTree = "<group>"; };
+		R3C000000000000000000002 /* Ogg.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Ogg.framework; path = dependencies/iOS/Ogg.framework; sourceTree = "<group>"; };
+		R3C000000000000000000003 /* vorbis.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = vorbis.framework; path = dependencies/iOS/vorbis.framework; sourceTree = "<group>"; };
+		R3C000000000000000000004 /* theora.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = theora.framework; path = dependencies/iOS/theora.framework; sourceTree = "<group>"; };
+		R3F000000000000000000001 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000002 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000003 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000004 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000005 /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000006 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000007 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000008 /* CoreHaptics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreHaptics.framework; path = System/Library/Frameworks/CoreHaptics.framework; sourceTree = SDKROOT; };
+		R3F000000000000000000009 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		R3F00000000000000000000A /* GameController.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameController.framework; path = System/Library/Frameworks/GameController.framework; sourceTree = SDKROOT; };
+		R3F00000000000000000000B /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		R3F00000000000000000000C /* OpenGLES.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGLES.framework; path = System/Library/Frameworks/OpenGLES.framework; sourceTree = SDKROOT; };
+		R3F00000000000000000000D /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		R30000450000000000000045 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				R3D000000000000000000001 /* SDL2.framework in Frameworks */,
+				R3D000000000000000000002 /* Ogg.framework in Frameworks */,
+				R3D000000000000000000003 /* vorbis.framework in Frameworks */,
+				R3D000000000000000000004 /* theora.framework in Frameworks */,
+				R3G000000000000000000001 /* UIKit.framework in Frameworks */,
+				R3G000000000000000000002 /* Foundation.framework in Frameworks */,
+				R3G000000000000000000003 /* AVFoundation.framework in Frameworks */,
+				R3G000000000000000000004 /* AudioToolbox.framework in Frameworks */,
+				R3G000000000000000000005 /* CoreAudio.framework in Frameworks */,
+				R3G000000000000000000006 /* CoreBluetooth.framework in Frameworks */,
+				R3G000000000000000000007 /* CoreGraphics.framework in Frameworks */,
+				R3G000000000000000000008 /* CoreHaptics.framework in Frameworks */,
+				R3G000000000000000000009 /* CoreMotion.framework in Frameworks */,
+				R3G00000000000000000000A /* GameController.framework in Frameworks */,
+				R3G00000000000000000000B /* Metal.framework in Frameworks */,
+				R3G00000000000000000000C /* OpenGLES.framework in Frameworks */,
+				R3G00000000000000000000D /* QuartzCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		R30000100000000000000010 = {
+			isa = PBXGroup;
+			children = (
+				R30000110000000000000011 /* RSDKv3 */,
+				R30000120000000000000012 /* Frameworks */,
+				R30000130000000000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		R30000110000000000000011 /* RSDKv3 */ = {
+			isa = PBXGroup;
+			children = (
+				R30000210000000000000021 /* Info.plist */,
+				R3A000000000000000000001 /* main.cpp */,
+				R3A000000000000000000002 /* RetroEngine.cpp */,
+				R3A000000000000000000003 /* Animation.cpp */,
+				R3A000000000000000000004 /* Audio.cpp */,
+				R3A000000000000000000005 /* Collision.cpp */,
+				R3A000000000000000000006 /* Debug.cpp */,
+				R3A000000000000000000007 /* Drawing.cpp */,
+				R3A000000000000000000008 /* Ini.cpp */,
+				R3A000000000000000000009 /* Input.cpp */,
+				R3A00000000000000000000A /* Math.cpp */,
+				R3A00000000000000000000B /* ModAPI.cpp */,
+				R3A00000000000000000000C /* Object.cpp */,
+				R3A00000000000000000000D /* Palette.cpp */,
+				R3A00000000000000000000E /* Player.cpp */,
+				R3A00000000000000000000F /* Reader.cpp */,
+				R3A000000000000000000010 /* Scene.cpp */,
+				R3A000000000000000000011 /* Scene3D.cpp */,
+				R3A000000000000000000012 /* Script.cpp */,
+				R3A000000000000000000013 /* Sprite.cpp */,
+				R3A000000000000000000014 /* String.cpp */,
+				R3A000000000000000000015 /* Text.cpp */,
+				R3A000000000000000000016 /* Userdata.cpp */,
+				R3A000000000000000000017 /* Video.cpp */,
+				R3A000000000000000000018 /* fcaseopen.c */,
+			);
+			path = RSDKv3;
+			sourceTree = "<group>";
+		};
+		R30000120000000000000012 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				R3C000000000000000000001 /* SDL2.framework */,
+				R3C000000000000000000002 /* Ogg.framework */,
+				R3C000000000000000000003 /* vorbis.framework */,
+				R3C000000000000000000004 /* theora.framework */,
+				R3F000000000000000000001 /* UIKit.framework */,
+				R3F000000000000000000002 /* Foundation.framework */,
+				R3F000000000000000000003 /* AVFoundation.framework */,
+				R3F000000000000000000004 /* AudioToolbox.framework */,
+				R3F000000000000000000005 /* CoreAudio.framework */,
+				R3F000000000000000000006 /* CoreBluetooth.framework */,
+				R3F000000000000000000007 /* CoreGraphics.framework */,
+				R3F000000000000000000008 /* CoreHaptics.framework */,
+				R3F000000000000000000009 /* CoreMotion.framework */,
+				R3F00000000000000000000A /* GameController.framework */,
+				R3F00000000000000000000B /* Metal.framework */,
+				R3F00000000000000000000C /* OpenGLES.framework */,
+				R3F00000000000000000000D /* QuartzCore.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		R30000130000000000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				R30000200000000000000020 /* Rsdkv3ios.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		R30000400000000000000040 /* Rsdkv3ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = R30000410000000000000041 /* Build configuration list for PBXNativeTarget "Rsdkv3ios" */;
+			buildPhases = (
+				R30000440000000000000044 /* Sources */,
+				R30000450000000000000045 /* Frameworks */,
+				R30000460000000000000046 /* Resources */,
+				R30000470000000000000047 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Rsdkv3ios;
+			productName = Rsdkv3ios;
+			productReference = R30000200000000000000020 /* Rsdkv3ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		R30000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					R30000400000000000000040 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = R30000020000000000000002 /* Build configuration list for PBXProject "Rsdkv3ios" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = R30000100000000000000010;
+			productRefGroup = R30000130000000000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				R30000400000000000000040 /* Rsdkv3ios */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R30000460000000000000046 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		R30000440000000000000044 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				R3B000000000000000000001 /* main.cpp in Sources */,
+				R3B000000000000000000002 /* RetroEngine.cpp in Sources */,
+				R3B000000000000000000003 /* Animation.cpp in Sources */,
+				R3B000000000000000000004 /* Audio.cpp in Sources */,
+				R3B000000000000000000005 /* Collision.cpp in Sources */,
+				R3B000000000000000000006 /* Debug.cpp in Sources */,
+				R3B000000000000000000007 /* Drawing.cpp in Sources */,
+				R3B000000000000000000008 /* Ini.cpp in Sources */,
+				R3B000000000000000000009 /* Input.cpp in Sources */,
+				R3B00000000000000000000A /* Math.cpp in Sources */,
+				R3B00000000000000000000B /* ModAPI.cpp in Sources */,
+				R3B00000000000000000000C /* Object.cpp in Sources */,
+				R3B00000000000000000000D /* Palette.cpp in Sources */,
+				R3B00000000000000000000E /* Player.cpp in Sources */,
+				R3B00000000000000000000F /* Reader.cpp in Sources */,
+				R3B000000000000000000010 /* Scene.cpp in Sources */,
+				R3B000000000000000000011 /* Scene3D.cpp in Sources */,
+				R3B000000000000000000012 /* Script.cpp in Sources */,
+				R3B000000000000000000013 /* Sprite.cpp in Sources */,
+				R3B000000000000000000014 /* String.cpp in Sources */,
+				R3B000000000000000000015 /* Text.cpp in Sources */,
+				R3B000000000000000000016 /* Userdata.cpp in Sources */,
+				R3B000000000000000000017 /* Video.cpp in Sources */,
+				R3B000000000000000000018 /* fcaseopen.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		R30000030000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"RETRO_USING_SDL2=1",
+					"RETRO_MOD_LOADER=1",
+					"RETRO_USE_HW_RENDER=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		R30000040000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"NDEBUG=1",
+					"RETRO_USING_SDL2=1",
+					"RETRO_MOD_LOADER=1",
+					"RETRO_USE_HW_RENDER=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		R30000420000000000000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/dependencies/iOS",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/RSDKv3",
+					"$(PROJECT_DIR)/dependencies/iOS/SDL2.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/Ogg.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/vorbis.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/theora.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/**",
+				);
+				INFOPLIST_FILE = RSDKv3/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rsdkmodding.rsdkv3ios;
+				PRODUCT_NAME = "Rsdkv3ios";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		R30000430000000000000043 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/dependencies/iOS",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/RSDKv3",
+					"$(PROJECT_DIR)/dependencies/iOS/SDL2.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/Ogg.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/vorbis.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/iOS/theora.framework/Headers",
+					"$(PROJECT_DIR)/dependencies/**",
+				);
+				INFOPLIST_FILE = RSDKv3/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rsdkmodding.rsdkv3ios;
+				PRODUCT_NAME = "Rsdkv3ios";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		R30000020000000000000002 /* Build configuration list for PBXProject "Rsdkv3ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				R30000030000000000000003 /* Debug */,
+				R30000040000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		R30000410000000000000041 /* Build configuration list for PBXNativeTarget "Rsdkv3ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				R30000420000000000000042 /* Debug */,
+				R30000430000000000000043 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = R30000010000000000000001 /* Project object */;
+}
